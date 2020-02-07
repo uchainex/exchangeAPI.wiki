@@ -2,5 +2,5 @@ Welcome to the exchangeAPI wiki! 目前关于apikey申请和修改，请联系�
 
 ***
 
-* 签名认证
+* [签名认证](https://github.com/uchainex/exchangeAPI/wiki/REST_authentication)
 * API Reference
