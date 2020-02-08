@@ -25,7 +25,7 @@
 ├─ code: Number (错误编码，0表示成功；其他值参考错误编码说明)
 └─ data: Object 
    └─ orderId: Number (订单编码)
-
+```
 
 ### 接口：单个撤单
 * 地址：/api/v1/cancelOrder
