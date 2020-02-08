@@ -26,31 +26,6 @@
 └─ data: Object 
    └─ orderId: Number (订单编码)
 
-```
-
-
-### 接口：申请注册API Key
-* 地址：/api/register/apiKey
-* 类型：GET
-* 状态码：200
-* 请求接口格式：
-
-```
-└─ userId: Number (用户id)
-
-```
-
-* 返回接口格式：
-
-```
-├─ msg: String 
-├─ code: Number (错误编码，0表示成功；其他值参考错误编码说明)
-└─ data: Object 
-   ├─ apiKeyId: String 
-   └─ accessSecret: String 
-
-```
-
 
 ### 接口：单个撤单
 * 地址：/api/v1/cancelOrder
