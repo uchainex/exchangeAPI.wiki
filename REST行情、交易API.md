@@ -1,10 +1,5 @@
 适用于bttrade.co站
 
-***本文档由 Rap2 (https://github.com/thx/rap2-delos) 生成***
-
-***本项目仓库：[http://rap2.taobao.org/repository/editor?id=243900](http://rap2.taobao.org/repository/editor?id=243900) ***
-
-***生成日期：2020-02-08 22:58:47***
 
 ### 接口：单个下单
 * 地址：/api/v1/commitOrder
