@@ -2,6 +2,7 @@
 ### 接口：单个下单
 * 地址：/api/v1/commitOrder
 * 类型：POST
+* 状态码：200
 * 请求接口格式：
 
 ```
@@ -11,7 +12,8 @@
 ├─ orderDirection: Number (方向：卖传1，买传2)
 ├─ priceType: Number (价格类型：限制传1，市价传2)
 ├─ accesskey: String 
-└─ sign: String 
+├─ sign: String 
+└─ reqTime: Number (请求时间，毫秒)
 
 ```
 
@@ -30,12 +32,14 @@
 ### 接口：单个撤单
 * 地址：/api/v1/cancelOrder
 * 类型：POST
+* 状态码：200
 * 请求接口格式：
 
 ```
 ├─ accesskey: String 
 ├─ sign: String 
-└─ orderId: Number (订单id)
+├─ orderId: Number (订单id)
+└─ reqTime: String (请求时间，毫秒)
 
 ```
 
@@ -52,12 +56,14 @@
 ### 接口：获取委托详情
 * 地址：/api/v1/getEntrustDeatil
 * 类型：POST
+* 状态码：200
 * 请求接口格式：
 
 ```
 ├─ accesskey: String 
 ├─ sign: String 
-└─ orderId: Number (订单id)
+├─ orderId: Number (订单id)
+└─ reqTime: Number (请求时间，毫秒)
 
 ```
 
@@ -85,6 +91,7 @@
 ### 接口：获取当前委托列表
 * 地址：/api/v1/getCurEntrustList
 * 类型：POST
+* 状态码：200
 * 请求接口格式：
 
 ```
@@ -95,7 +102,8 @@
 ├─ assetId: Number (币对id)
 ├─ orderDirection: Number (方向，1卖2买)
 ├─ startTime: Number (委托开始时间，毫秒)
-└─ endTime: Number (委托结束时间，毫秒)
+├─ endTime: Number (委托结束时间，毫秒)
+└─ reqTime: String (请求时间，毫秒)
 
 ```
 
@@ -127,6 +135,7 @@
 ### 接口：获取历史委托列表
 * 地址：/api/v1/getHisEntrustList
 * 类型：POST
+* 状态码：200
 * 请求接口格式：
 
 ```
@@ -137,7 +146,8 @@
 ├─ assetId: Number (币对id)
 ├─ orderDirection: Number (方向，1卖2买)
 ├─ startTime: Number (委托开始时间，毫秒)
-└─ endTime: Number (委托结束时间，毫秒)
+├─ endTime: Number (委托结束时间，毫秒)
+└─ reqTime: Number (请求时间，毫秒)
 
 ```
 
@@ -167,11 +177,13 @@
 ### 接口：获取用户资产
 * 地址：/api/v1/getUserCapital
 * 类型：POST
+* 状态码：200
 * 请求接口格式：
 
 ```
 ├─ accesskey: String 
-└─ sign: String 
+├─ sign: String 
+└─ reqTime: String (请求时间，毫秒)
 
 ```
 
@@ -193,11 +205,13 @@
 ### 接口：获取交易对列表
 * 地址：/api/v1/getUsdkList
 * 类型：POST
+* 状态码：200
 * 请求接口格式：
 
 ```
 ├─ accesskey: String 
-└─ sign: String 
+├─ sign: String 
+└─ reqTime: Number (请求时间，毫秒)
 
 ```
 
