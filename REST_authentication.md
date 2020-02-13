@@ -13,8 +13,8 @@
 # 签名方式
 1. 把请求参数按照ASCII值排序，最后拼接上 &accessSecret=（accessSecret具体的值），然后通过MD5加密，加密后的串转化为大写；
 2. 把1得到的串作为参数sign的值；
-签名示例：
+### 签名示例：
 比如单个撤单接口：
-accesskey=123456&orderId=673812440270465&reqTime=1581560488040&accessSecret=987654321
-sign=2B2012FF92ED7FD6849CE456C35AC9BC
+`accesskey=123456&orderId=673812440270465&reqTime=1581560488040&accessSecret=987654321`
+签名结果：`2B2012FF92ED7FD6849CE456C35AC9BC`
 
