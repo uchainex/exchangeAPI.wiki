@@ -1,3 +1,4 @@
+**特别注意：所有POST请求参数均是JSON格式**
 
 ### 接口：单个下单
 * 地址：/api/v1/commitOrder
