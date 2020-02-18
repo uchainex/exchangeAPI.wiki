@@ -228,3 +228,113 @@
    └─ tradingAmountPrecision: Number (交易数量小数点)
 
 ```
+
+### 接口：获取最新行情
+* 地址：/api/v1/getMarketList
+* 类型：POST
+* 状态码：200
+* 请求接口格式：
+
+```
+├─ accesskey: String 
+├─ sign: String 
+├─ reqTime: String (请求时间，毫秒)
+└─ id: Number (币对id，不传，查询所有)
+
+```
+
+* 返回接口格式：
+
+```
+├─ msg: String 
+├─ code: Number (错误编码，0表示成功；其他值参考错误编码说明)
+└─ data: Object 
+   ├─ id: Number (币对id)
+   ├─ name: String (币对名称)
+   ├─ lastPrice: String (最新价)
+   ├─ gain: String (涨跌幅，+表示涨)
+   ├─ lowStr: String (24H最低价)
+   ├─ highStr: String (24H最高价)
+   ├─ totalVolume: String (24H成交量)
+   └─ totalAmount: String (24H成交额)
+
+```
+
+
+### 接口：获取K线
+* 地址：/api/v1/getHisKilne
+* 类型：POST
+* 状态码：200
+* 请求接口格式：
+
+```
+├─ accesskey: String 
+├─ sign: String 
+├─ reqTime: String (请求时间，毫秒)
+├─ id: Number (币对id)
+├─ startTime: Number (K线开始时间，毫秒)
+├─ endTime: Number (K线结束时间，毫秒)
+└─ resolution: Number (K线单位：
+1一分钟；
+2十五分钟；
+3一小时；
+4一天；
+5五分钟；
+6三十分钟；
+7四小时；
+8六小时；
+9一周)
+
+```
+
+* 返回接口格式：
+
+```
+├─ msg: String 
+├─ code: Number (错误编码，0表示成功；其他值参考错误编码说明)
+└─ data: Object 
+   ├─ id: Number (币对id)
+   └─ lines: Array 
+      ├─ close: String (收盘价)
+      ├─ open: String (开盘价)
+      ├─ high: String (最高)
+      ├─ low: String (最低价)
+      ├─ time: String (时间)
+      └─ volume: String (交易量)
+
+```
+
+
+### 接口：获取全部委托（深度）
+* 地址：/api/v1/getAllEntrust
+* 类型：POST
+* 状态码：200
+* 请求接口格式：
+
+```
+├─ accesskey: String 
+├─ sign: String 
+├─ reqTime: String (请求时间，毫秒)
+├─ id: Number (币对id)
+└─ precision: String (价格精度，0表示保留整数，1表示保留1位小数，首次调用传空，响应数据将返回币对支持的精度)
+
+```
+
+* 返回接口格式：
+
+```
+├─ msg: String 
+├─ code: Number (错误编码，0表示成功；其他值参考错误编码说明)
+└─ data: Object 
+   ├─ id: Number (币对id)
+   ├─ pricision: String (币对支持的精度)
+   ├─ asks: Array (卖单列表)
+   │  ├─ price: String (价格)
+   │  ├─ amount: String (数量)
+   │  └─ totalAmount: String (深度累计数量)
+   └─ bids: Array (买单列表)
+      ├─ price: String (价格)
+      ├─ amount: String (数量)
+      └─ totalAmount: String (深度累计数量)
+
+```
